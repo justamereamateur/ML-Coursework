@@ -1,0 +1,7 @@
+Shape after dropna: (15100, 21)
+X_train: (12080, 20) | X_test: (3020, 20)
+Accident_Severity
+Moderate Accident    0.354
+No Accident          0.338
+Severe Accident      0.308
+Name: proportion, dtype: float64
