@@ -1,0 +1,5 @@
+,Biker_Occupation,Biker_Education_Level,Talk_While_Riding,Smoke_While_Riding,Wearing_Helmet,Motorcycle_Ownership,Valid_Driving_License,Bike_Condition,Road_Type,Road_condition,Weather,Time_of_Day,Accident_Severity
+count,15100,15100,15100,15100,15100,15100,15100,15100,15100,15100,15100,15100,15100
+unique,4,3,3,3,2,2,2,2,3,2,3,5,3
+top,Student,Above high school,Sometimes,Sometimes,Yes,Bought with own money,Yes,New,City Road,Dry,Clear,Afternoon,Moderate Accident
+freq,5342,9529,6549,7936,7936,10285,8177,8257,5608,10019,5363,6900,5350
